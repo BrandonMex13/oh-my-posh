@@ -1,0 +1,82 @@
+{
+  "$schema": "https://raw.githubusercontent.com/JanDeDobbeleer/oh-my-posh/main/themes/schema.json",
+  "version": 2,
+  "blocks": [
+    {
+      "type": "prompt",
+      "alignment": "left",
+      "segments": [
+        {
+          "type": "session",
+          "style": "diamond",
+          "leading_diamond": "",
+          "trailing_diamond": "",
+          "background": "#2e3440",
+          "foreground": "#d8dee9",
+          "template": " {{ .UserName }} "
+        },
+        {
+          "type": "path",
+          "style": "powerline",
+          "powerline_symbol": "",
+          "background": "#434c5e",
+          "foreground": "#eceff4",
+          "properties": {
+            "style": "agnoster_short"
+          },
+          "template": "  {{ .Path }} "
+        },
+        {
+          "type": "git",
+          "style": "powerline",
+          "powerline_symbol": "",
+          "background": "#4c566a",
+          "foreground": "#a3be8c",
+          "template": " {{ .RepoName }} {{ .HEAD }}{{ if .Working.Changed }} *{{ end }} "
+        },
+        {
+          "type": "executiontime",
+          "style": "diamond",
+          "trailing_diamond": "",
+          "background": "#3b4252",
+          "foreground": "#ebcb8b",
+          "template": "  {{ .FormattedMs }} ",
+          "properties": {
+            "threshold": 0
+          }
+        }
+      ]
+    },
+    {
+      "type": "prompt",
+      "alignment": "right",
+      "segments": [
+        {
+          "type": "time",
+          "style": "diamond",
+          "leading_diamond": "",
+          "trailing_diamond": "",
+          "background": "#2e3440",
+          "foreground": "#88c0d0",
+          "properties": {
+            "time_format": "2006-01-02 15:04:05"
+          },
+          "template": "   {{ .CurrentDate | date \"02 Jan 2006 - 15:04:05\" }} "
+        }
+      ]
+    },
+    {
+      "type": "prompt",
+      "alignment": "left",
+      "newline": true,
+      "segments": [
+        {
+          "type": "text",
+          "style": "plain",
+          "foreground": "#88c0d0",
+          "template": "❯ "
+        }
+      ]
+    }
+  ]
+}
