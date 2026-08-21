@@ -10,3 +10,6 @@ oh-my-posh init pwsh --config "$HOME\<NOMBRE-DEL-ARCHIVO>.json" | Invoke-Express
 
 ```
 Nota: considerar que de instalarse en otra ruta esta se debe de modificar.
+
+Otro punto importante a considerar es que es necesario cambiar la funte de la terminal por alguna de [NERD FONTS](https://www.nerdfonts.com/)
+Por ejemplo podriamos usar la "_MesloLGM Nerd Font_"
